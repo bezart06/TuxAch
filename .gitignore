@@ -1,0 +1,9 @@
+base_achievements.cpp
+
+# GitHub Releases
+linux_achievements
+*.so
+
+# Editor configs
+compile_flags.txt
+.zed/
